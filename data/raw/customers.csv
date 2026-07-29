@@ -1,0 +1,151 @@
+customer_id,customer_name,region,industry,signup_date
+C300,Blue Logistics,Midwest,Retail,2023-07-19
+C301,north technologies,Northeast,Manufacturing,2022-05-29
+C302,Cedar Energy,West,Healthcare,2023-01-28
+C303,Summit Consulting,west,Healthcare,2022-07-15
+C304,Pacific Energy,West,Technology,2024-08-01
+C305,PACIFIC MANUFACTURING,Northeast,Retail,2023-09-06
+C306,Union Foods,west,Finance,2023-06-05
+C307,Crown Logistics,South,Retail,2024-02-04
+C308,  Silver Manufacturing  ,South,Professional Services,2024-06-19
+C309,Union Manufacturing,Midwest,Energy,2022-05-20
+C310,Pacific Media,West,Finance,2024-06-03
+C311,Metro Retail Group,west,Professional Services,2022-03-13
+C312,Pacific Manufacturing,Midwest,Energy,2022-10-10
+C313,  Crown Media  ,West,Media,2024-03-02
+C314,Harbor Logistics,Northeast,Media,2024-03-19
+C315,Lakeside Health Systems,west,Technology,2024-05-24
+C316,Vista Energy,West,Energy,2023-03-01
+C317,Metro Logistics,west,Technology,2022-12-15
+C318,North Foods,West,Manufacturing,2024-08-14
+C319,Lakeside Energy,Northeast,Retail,2024-03-17
+C320,Riverbend Media,west,Finance,2023-06-04
+C321,Vista Retail Group,South,Finance,2022-10-01
+C322,Pacific Logistics,Northeast,Technology,2024-04-20
+C323,Harbor Logistics,West,Retail,2022-01-03
+C324,North Logistics,west,Healthcare,2022-10-17
+C325,Harbor Media,Northeast,Finance,2024-01-14
+C326,Harbor Manufacturing,West,Healthcare,2022-11-02
+C327,blue consulting,South,Professional Services,2024-05-07
+C328,Metro Manufacturing,South,Retail,2023-08-25
+C329,Granite Health Systems,West,Healthcare,2023-08-17
+C330,  North Consulting  ,South,Manufacturing,2023-11-07
+C331,Granite Consulting,Northeast,Energy,2023-05-17
+C332,Cedar Health Systems,South,Media,2024-06-05
+C333,Union Health Systems,Midwest,Media,2022-06-02
+C334,Summit Financial,South,Technology,2023-04-03
+C335,  Lakeside Manufacturing  ,Midwest,Manufacturing,2023-07-06
+C336,granite manufacturing,west,Finance,2023-05-11
+C337,HARBOR FINANCIAL,Northeast,Technology,2022-12-20
+C338,Blue Health Systems,west,Technology,2022-12-07
+C339,Summit Energy,west,Media,2023-07-20
+C340,Riverbend Financial,South,Retail,2024-02-21
+C341,  Lakeside Media  ,South,Finance,2023-07-11
+C342,Cedar Manufacturing,South,Technology,2023-01-22
+C343,summit financial,west,Finance,2023-04-12
+C344,Riverbend Media,Northeast,Energy,2024-08-13
+C345,Cedar Consulting,Northeast,Retail,2022-11-26
+C346,Union Health Systems,Midwest,Professional Services,2024-06-09
+C347,Crown Financial,West,Finance,2022-07-13
+C348,CEDAR LOGISTICS,Northeast,Healthcare,2023-12-16
+C349,CROWN FINANCIAL,South,Technology,2022-09-02
+C350,Lakeside Retail Group,Midwest,Healthcare,2023-08-09
+C351,Cedar Retail Group,South,Retail,2023-01-28
+C352,Harbor Foods,west,Manufacturing,2022-08-28
+C353,Blue Manufacturing,west,Healthcare,2024-05-26
+C354,Riverbend Retail Group,South,Technology,2024-03-05
+C355,Crown Technologies,Northeast,Technology,2023-02-25
+C356,SUMMIT FOODS,West,Media,2022-02-14
+C357,Union Logistics,South,Retail,2022-11-22
+C358,Pacific Health Systems,Northeast,Media,2024-02-02
+C359,Union Media,Midwest,Technology,2023-04-30
+C360,Metro Consulting,South,Energy,2023-12-24
+C361,Pacific Retail Group,Midwest,Technology,2024-07-24
+C362,Lakeside Retail Group,Northeast,Professional Services,2024-04-10
+C363,North Retail Group,Northeast,Professional Services,2023-01-26
+C364,Union Foods,Northeast,Media,2023-01-31
+C365,Crown Health Systems,Northeast,Media,2023-11-11
+C366,Lakeside Manufacturing,west,Retail,2024-03-22
+C367,North Energy,Northeast,Manufacturing,2024-04-20
+C368,Crown Energy,west,Energy,2023-10-30
+C369,Crown Health Systems,West,Food & Beverage,2022-06-05
+C370,Silver Health Systems,west,Technology,2023-05-23
+C371,Cedar Manufacturing,Midwest,Manufacturing,2024-09-14
+C372,Cedar Technologies,West,Retail,2022-02-07
+C373,Metro Media,Midwest,Finance,2022-05-10
+C374,North Manufacturing,South,Manufacturing,2023-05-30
+C375,Cedar Retail Group,South,Technology,2024-09-15
+C376,CEDAR LOGISTICS,west,Manufacturing,2023-08-28
+C377,Union Technologies,Midwest,Healthcare,2022-12-06
+C378,Harbor Manufacturing,South,Media,2024-06-09
+C379,Granite Health Systems,South,Professional Services,2022-04-13
+C380,  Riverbend Foods  ,South,Media,2024-06-14
+C381,Silver Health Systems,West,Technology,2024-05-15
+C382,Blue Technologies,West,Healthcare,2023-03-27
+C383,Silver Manufacturing,Northeast,Energy,2022-04-13
+C384,Cedar Media,Midwest,Media,2023-06-23
+C385,Metro Technologies,South,Retail,2024-07-21
+C386,CEDAR MEDIA,Midwest,Media,2023-04-13
+C387,Silver Foods,Northeast,Food & Beverage,2022-01-16
+C388,Summit Consulting,west,Energy,2024-01-10
+C389,Metro Media,Northeast,Food & Beverage,2022-05-28
+C390,Cedar Financial,South,Food & Beverage,2023-02-24
+C391,Lakeside Consulting,west,Retail,2024-06-10
+C392,Union Energy,west,Healthcare,2023-11-02
+C393,Silver Health Systems,Northeast,Food & Beverage,2024-09-20
+C394,Lakeside Retail Group,South,Energy,2022-06-08
+C395,Cedar Media,west,Media,2022-03-18
+C396,granite technologies,Northeast,Technology,2023-04-26
+C397,Silver Financial,Northeast,Energy,2024-03-11
+C398,pacific retail group,South,Professional Services,2024-09-19
+C399,Vista Consulting,Northeast,Manufacturing,2022-09-29
+C400,Blue Energy,Northeast,Media,2022-12-13
+C401,Silver Consulting,Northeast,Retail,2023-10-01
+C402,Riverbend Foods,Midwest,Food & Beverage,2023-12-11
+C403,Pacific Retail Group,West,Technology,2023-02-12
+C404,North Manufacturing,Midwest,Food & Beverage,2023-10-28
+C405,Pacific Retail Group,Northeast,Retail,2022-03-24
+C406,Riverbend Media,West,Energy,2024-05-22
+C407,Harbor Health Systems,west,Professional Services,2022-12-03
+C408,BLUE ENERGY,Midwest,Manufacturing,2024-05-22
+C409,Silver Media,Midwest,Professional Services,2023-11-22
+C410,Granite Technologies,Midwest,Media,2024-05-29
+C411,Vista Consulting,South,Energy,2023-07-01
+C412,Harbor Foods,Northeast,Manufacturing,2023-01-25
+C413,Harbor Energy,west,Finance,2024-09-04
+C414,Riverbend Energy,west,Professional Services,2022-11-21
+C415,Lakeside Health Systems,west,Food & Beverage,2023-10-04
+C416,Cedar Media,Northeast,Media,2024-01-06
+C417,Pacific Financial,West,Media,2024-06-27
+C418,Riverbend Financial,Midwest,Manufacturing,2024-02-17
+C419,Union Technologies,Northeast,Finance,2023-05-15
+C420,Blue Retail Group,Midwest,Technology,2024-06-12
+C421,Metro Retail Group,Northeast,Professional Services,2023-07-09
+C422,Blue Foods,Midwest,Healthcare,2022-02-06
+C423,Harbor Energy,Northeast,Technology,2023-09-25
+C424,Pacific Foods,West,Media,2022-03-12
+C425,Lakeside Consulting,west,Media,2022-08-29
+C426,North Consulting,Midwest,Retail,2023-10-09
+C427,North Technologies,Northeast,Manufacturing,2023-12-02
+C428,Metro Foods,West,Finance,2024-08-01
+C429,Riverbend Media,West,Healthcare,2022-10-22
+C430,Pacific Energy,west,Technology,2022-08-21
+C431,METRO ENERGY,Northeast,Professional Services,2024-02-04
+C432,Silver Foods,Midwest,Manufacturing,2022-04-03
+C433,Crown Energy,South,Professional Services,2023-03-21
+C434,GRANITE MEDIA,West,Energy,2022-04-11
+C435,Granite Consulting,West,Retail,2024-02-18
+C436,BLUE FOODS,west,Finance,2023-10-11
+C437,Summit Logistics,Northeast,Retail,2023-12-22
+C438,Union Health Systems,South,Media,2024-06-12
+C439,Union Foods,South,Retail,2022-04-13
+C440,Crown Foods,South,Healthcare,2023-03-31
+C441,  Blue Energy  ,Northeast,Media,2022-06-20
+C442,North Technologies,Midwest,Technology,2023-12-12
+C443,Blue Logistics,West,Professional Services,2022-11-03
+C444,Pacific Health Systems,Northeast,Technology,2024-07-14
+C445,Granite Retail Group,South,Energy,2022-01-30
+C446,Vista Manufacturing,West,Media,2022-02-17
+C447,Pacific Energy,West,Media,2022-11-29
+C448,Lakeside Technologies,South,Finance,2024-03-26
+C449,Granite Manufacturing,South,Media,2022-02-27

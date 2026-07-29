@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price
+P200,Pro Suite 0,Software License,1917.15
+P201,Core Platform 1,Add-On Module,1370.48
+P202,Advanced Toolkit 2,Training,1956.63
+P203,Pro Service 3,Hardware,1348.37
+P204,Enterprise Service 4,Hardware,50.4
+P205,Pro Bundle 5,Hardware,843.18
+P206,Standard Bundle 6,Software License,96.72
+P207,Core Service 7,Software License,2325.29
+P208,Standard Platform 8,Training,2201.87
+P209,Standard Toolkit 9,Add-On Module,2086.58
+P210,Enterprise System 10,Hardware,802.41
+P211,Standard System 11,Training,190.92
+P212,Core System 12,Training,2200.12
+P213,Pro Package 13,Add-On Module,2369.03
+P214,Core Platform 14,Training,258.85
+P215,Plus System 15,Add-On Module,1239.68
+P216,Enterprise Platform 16,Support Plan,218.57
+P217,Lite Bundle 17,Add-On Module,1912.48
+P218,Standard System 18,Hardware,1925.29
+P219,Core Package 19,Hardware,363.56
+P220,Enterprise System 20,Add-On Module,1213.44
+P221,Standard Service 21,Support Plan,1396.02
+P222,Advanced Service 22,Support Plan,698.39
+P223,Pro Platform 23,Hardware,2186.46
+P224,Advanced Suite 24,Support Plan,1085.69
+P225,Advanced Toolkit 25,Training,567.91
+P226,Lite Toolkit 26,Software License,1370.28
+P227,Pro Platform 27,Training,1837.33
+P228,Plus System 28,Hardware,541.82
+P229,Standard Platform 29,Support Plan,812.7
+P230,Core Bundle 30,Add-On Module,2487.12
+P231,Lite System 31,Software License,1641.2
+P232,Lite Platform 32,Add-On Module,1122.35
+P233,Standard Platform 33,Hardware,1317.06
+P234,Enterprise System 34,Support Plan,345.46
+P235,Plus Package 35,Add-On Module,599.51
+P236,Standard System 36,Add-On Module,877.31
+P237,Plus Bundle 37,Software License,1490.36
+P238,Plus Bundle 38,Software License,612.78
+P239,Standard Platform 39,Support Plan,588.53
